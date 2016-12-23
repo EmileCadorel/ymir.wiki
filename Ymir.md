@@ -21,7 +21,3 @@ La compilation est séparée en plusieurs phases.
 * **Génération du code de la cible :**
 
  Le langage intermédiaire est transformer en fichier objet, puis sont envoyé à l'éditeur de lien (pour le moment gcc).
-
-## Syntaxe et Sémantique
-
-- [Declarations](declarations)
