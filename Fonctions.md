@@ -1,0 +1,68 @@
+## Fonctions
+
+Les fonctions peuvent être déclarées sous trois formes.
+- **Les fonctions pure :**
+
+ Les fonctions pures sont des fonctions qui vont être compilées même si elles ne sont jamais appelées.
+ Les types des variables ne sont pas inférés, mais sont écris explicitement.
+ 
+ ```D
+    def foo (a : int, b : int) {
+     // ...
+    }
+
+    def foo2 () : int {
+     // ...
+    }
+  ```
+
+  Le type de retour des fonctions pures est optionnel, il sera déduit lors de la compilation.
+
+- **Les fonctions impures :**
+
+ Les fonctions impures se différencient des fonctions pures au niveau de leurs paramètres.
+ Leurs types vont être inféré au moment de leurs appels.
+ 
+  ```D
+   def foo (a, b : int, c) { // a et c n'ont pas de type
+     // ...
+   } 
+
+   // ...
+   foo (10, 2, "salut"); // OK, avec a : int et c : string
+   foo (10, 'salut', 1); // Erreur, b doit etre de type int
+   ```
+   Comme pour les fonctions pures, il n'est pas obligatoire de mettre le type de retour qui va être déduit.
+ 
+- **Les fonctions externes :**
+
+ Les fonctions externes sont des fonctions qui n'ont pas de code, leur code doit être fourni au moment de l'édition des liens.
+ Ces fonctions doivent être déclarées avec leurs types, ainsi que leur type de retour qui ne peut être déduit.
+
+  ```D
+   extern foo (a : int) : double;
+   extern (C) putchar (c : char); // le type de retour n'est pas donné, _void_ par défaut.
+    // ...
+   let b = foo (10);
+   putchar ('Y'); 
+   ```
+
+## Cas particuliers.
+
+ Pour les fonctions récursives, il est obligatoire de mettre le type de retour de la fonction, s'il n'est pas déduit avant son appel.
+
+ ``` D
+  def fibo (n : int) {
+     if (n < 2) return n; // n est de type _int_, le type de la fonction est _int_
+     else return fibo (n - 1) + fibo (n - 2); // pas de problème le type de fibo a été déduit
+  }
+
+  def facto (n : int) {
+    if (n >= 1) return facto (n - 1) * n; // Erreur, on ne connaît pas le type de facto
+    else return 1;
+  }
+ ```
+
+
+  
+
