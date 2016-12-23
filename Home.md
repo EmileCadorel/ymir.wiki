@@ -1,1 +1,1 @@
-Welcome to the ymir wiki!
+[Référence du langage](Ymir)
