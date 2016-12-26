@@ -24,4 +24,23 @@ print (b.f);
 print (b.s); // Erreur, la structure B(float) n'a pas d'attribut 's'
 b.tab += [10];
 ```
+## Appel
+
+Les attributs des structures sont passés par référence
+```D
+
+struct (attr : int) A;
+
+def foo (a : A) {
+    a.attr = 123; // les attributs de a sont passé par références
+    a = A (2); // a ne sera pas changé en sortie de fonction
+}
+
+// ...
+let a = A (0);
+foo (a);
+println (a.attr); // 123
+```
+
+
 
