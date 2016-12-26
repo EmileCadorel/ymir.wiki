@@ -106,7 +106,20 @@ def main () {
     }
 }
 
+```
+
+La surcharge fonctionne de la même manière avec les fonctions privées. Elles sont en concurrence avec les fonctions de scope plus large.
+
+```D
+def foo () {
+}
+
+def main () {
+def foo () {}
+
+foo (); // Erreur, impossible de déduire quelle fonction appelée.
+
+}
 
 ```
-  
 
