@@ -62,7 +62,23 @@ Les fonctions peuvent être déclarées sous trois formes.
     else return 1;
   }
  ```
+## Surcharge
 
+Les fonctions peuvent être surchargées qu'elle soit pure ou non.
+```D
+def foo (a : int, b) {
+// ...
+}
+
+def foo (a, b : int) {
+// ...
+}
+
+//...
+foo (10, 'salut'); // la première fonction est appelé
+foo ('salut', 10); // la deuxième fonction est appelé
+foo (10, 10); // Erreur, la surcharge fonctionne autant avec les deux prototypes.
+```
 
   
 
