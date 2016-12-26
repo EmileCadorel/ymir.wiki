@@ -13,6 +13,7 @@ Et on les instancie:
 
 ```D
 let a = A (10), b = B (.1, []);
+let b2 = b; // b2 est une reference vers b, aucune recopie n'est faite.
 
 ```
 L'accès au paramètre se fait avec l'opérateur '.'
