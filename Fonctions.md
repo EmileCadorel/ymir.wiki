@@ -115,10 +115,9 @@ def foo () {
 }
 
 def main () {
-def foo () {}
+    def foo () {}
 
-foo (); // Erreur, impossible de déduire quelle fonction appelée.
-
+    foo (); // Erreur, impossible de déduire quelle fonction appelée.
 }
 
 ```
