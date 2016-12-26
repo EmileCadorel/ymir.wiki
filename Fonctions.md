@@ -99,10 +99,11 @@ def foo () {
 }
 
 def main () {
+    test (); // Ok, 'La' (toutes les déclarations se font avant d'entrer dans le bloc)
+
     def test () { // Ok, cette fonction n'appartient pas au même bloc, elle peut être redéfinie
          println ("La");
     }
-    test (); // Ok, 'La'
 }
 
 
