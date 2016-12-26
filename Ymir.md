@@ -21,3 +21,24 @@ La compilation est séparée en plusieurs phases.
 * **Génération du code de la cible :**
 
  Le langage intermédiaire est transformer en fichier objet, puis sont envoyé à l'éditeur de lien (pour le moment gcc).
+
+
+## Programme
+
+Un programme Ymir doit contenir un point d'entrée - la fonction _main_.
+
+la fonction _main_ est une fonction pure par définition.
+
+
+```D
+def main () {
+}
+```
+ ou 
+```D
+def main (params) { // params est un array!string
+}
+
+```
+Par défaut la fonctions _main_ renvoie la valeur 0.
+
