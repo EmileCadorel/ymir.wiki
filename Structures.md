@@ -42,5 +42,22 @@ foo (a);
 println (a.attr); // 123
 ```
 
+## Structure privée
+
+ Il est possible de déclarer des structures dans des blocs, elles deviennent privées à ce bloc.
+
+ ```D
+ def test () {}
+ def foo () {
+     {
+        struct (a : int) C;
+        struct (a : int, f : float) test; // Erreur, 'test' existe déjà, c'est une fonction
+        let a = C (123); // Ok, a est de type 'C'
+     }
+     let c = C (10); // Erreur, 'C' n'existe pas
+ }
+ ```
+
+
 
 
