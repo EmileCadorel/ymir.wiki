@@ -40,5 +40,5 @@ def main (params) { // params est un array!string
 }
 
 ```
-Par défaut la fonctions _main_ renvoie la valeur 0.
+Par défaut la fonction _main_ renvoie la valeur 0.
 
