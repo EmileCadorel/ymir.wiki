@@ -87,22 +87,22 @@ Il est possible de déclarer une fonction dans un bloc. Celle-ci est alors priv�
 ```D
 
 def foo () {
-{
-def test () {
-println ("Ici");
-}
+    {
+       def test () {
+            println ("Ici");
+       }
 
-test (); // Ok, 'Ici'
-}
+       test (); // Ok, 'Ici'
+     }
 
-test (); // Erreur, symbole inconnu test
+     test (); // Erreur, symbole inconnu test
 }
 
 def main () {
-def test () { // Ok, cette fonction n'appartient pas au même bloc, elle peut être redéfinie
-println ("La");
-}
-test (); // Ok, 'La'
+    def test () { // Ok, cette fonction n'appartient pas au même bloc, elle peut être redéfinie
+         println ("La");
+    }
+    test (); // Ok, 'La'
 }
 
 
