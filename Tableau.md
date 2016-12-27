@@ -43,3 +43,13 @@ let b = cast:string (['a', 'b', 'c']);
 
 ```
 
+## Operateur
+
+Comme pour les _string_ les tableaux surchargent l'operateur _+_
+
+```D
+let a = [1] + [2];
+a += [1, 2, 3]; 
+println (a); // '[1, 2, 1, 2, 3]'
+```
+
