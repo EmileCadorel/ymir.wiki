@@ -41,6 +41,7 @@ let b = ('r').typeid;
 - **min_exp**, la valeur minimal tel que 2^min_exp est représentable.
 - **infinity**, la valeur qui représente l'infini en nombre flottant.
 - **typeid**, le type sous forme de chaine.
+- **sqrt**, la racine carré du float (_float.sqrt_ => 0.)
 
 
 
