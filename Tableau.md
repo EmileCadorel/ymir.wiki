@@ -17,7 +17,7 @@ let d = ["salut", [1, 2]]; // Erreur, type incompatible (string) et (array!int)
 Ils peuvent être passé en paramètre de fonction, mais uniquement par référence.
 
 ```D
-def foo (a : array!string) {
+def foo (a : [string]) {
    a [0] = 'Oui !!';
    a = ["Non '-_-"];
 }
@@ -39,6 +39,7 @@ Ainsi, il est tout à fait possible de passer de l'un à l'autre.
 let a = 'Salut';
 println (a); // Ok, 'Salut'
 println (cast:array!(char) (a)); // Ok, '[S, a, l, u, t]'
+// ou cast:[char] (a);
 let b = cast:string (['a', 'b', 'c']);
 
 ```
