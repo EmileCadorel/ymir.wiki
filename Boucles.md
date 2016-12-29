@@ -1,12 +1,12 @@
 # Boucles
 
  Ymir propose deux types de boucles :
- * Les boucles While
- * Les boucles For
+ * Les boucles _While_
+ * Les boucles _For_
 
 # While
 
- While boucle jusqu'à ce que la condition soit fausse.
+ _While_ boucle jusqu'à ce que la condition soit fausse.
 
 ```D
 let i = 0;
@@ -20,7 +20,7 @@ while i < 101 {
 ```
 # For
 
- La boucle for itère sur un type itérable.
+ La boucle _For_ itère sur un type itérable.
  Les types itérables sont :
   - string
   - array!T
