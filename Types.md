@@ -43,5 +43,25 @@ let b = ('r').typeid;
 - **typeid**, le type sous forme de chaine.
 - **sqrt**, la racine carré du float (_float.sqrt_ => 0.)
 
+ # Range
+ Le type range est un type particulier, il prend un type en templates (entre [float, char, int, long]).
+ Il s'obtient avec la syntaxe 
+
+```D
+let a = 0 .. 8;
+```
+
+et possède deux propriétés :
+ - **fst**, le premier élément du range
+ - **scd**, le second élément du range
+
+ Le type range est un type itérable.
+```D
+let a = 10 .. -1;
+for (it in a) print (it);
+```
+
+
+
 
 
