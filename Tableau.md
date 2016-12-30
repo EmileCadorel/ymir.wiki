@@ -1,6 +1,6 @@
 #Tableau
 
-Ymir permet l'utilisation de tableau dynamique directement dans le langage sans importation de bibliothèque
+Ymir permet l'utilisation de tableau dynamique directement dans le langage sans importation de bibliothèque. 
 Les tableaux sont libérés par le garbage collector lorsqu'il n'y a plus de référence sur eux.
 
 ## Declaration
