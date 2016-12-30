@@ -55,7 +55,8 @@ et possède deux propriétés :
  - **fst**, le premier élément du range
  - **scd**, le second élément du range
 
- Le type range est un type itérable.
+ 
+Le type range est un type itérable.
 ```D
 let a = 10 .. -1;
 for (it in a) print (it);
