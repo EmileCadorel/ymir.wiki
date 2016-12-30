@@ -24,6 +24,7 @@ while i < 101 {
  Les types itérables sont :
   - string
   - array!T
+  - range
 
 ```D
 for it in [1, 2, 3, 4, 5]
@@ -32,6 +33,15 @@ for it in [1, 2, 3, 4, 5]
 //'12345'
 ```
 
+ Les _Ranges_ sont des types créés pour pouvoir itérer sur un intervalle.
+ 
+```D
+for it in 0 .. 6
+   print (it); // '12345'
+
+for it in 6 .. 0
+  print (it); // '654321'
+```
 
 
 
