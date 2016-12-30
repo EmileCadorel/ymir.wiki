@@ -14,7 +14,7 @@ c = b; // Erreur, pas d'operateur '=' entre (int) et (string).
 ```
 
 # Type primitif
-Les types primitifs ont des propriétés qui peuvent être récupérées à partir du type ou du expression du même type.
+Les types primitifs ont des propriétés qui peuvent être récupérées à partir du type ou d'expression du même type.
 ```D
 // ...
 let a = long.max;
