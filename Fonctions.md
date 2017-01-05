@@ -48,7 +48,10 @@ Les fonctions peuvent être déclarées sous trois formes.
    ```
 
  Les fonctions externes ne sont pas importé par défaut. Pour les importées il faut les déclarer comme public.
-
+ 
+ ```D
+ public extern (C) putchar (c : char);
+ ```
 
 ## Cas particuliers.
 
