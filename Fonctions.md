@@ -49,6 +49,8 @@ Les fonctions peuvent être déclarées sous trois formes.
 
 ## Cas particuliers.
 
+ - Récursivité.
+
  Pour les fonctions récursives, il est obligatoire de mettre le type de retour de la fonction, s'il n'est pas déduit avant son appel.
 
  ``` D
@@ -62,6 +64,10 @@ Les fonctions peuvent être déclarées sous trois formes.
     else return 1;
   }
  ```
+ - Import
+Les fonctions pure importé qui ne contiennent pas de type de retour, seront considéré comme des fonctions externes void.
+
+
 ## Surcharge
 
 Les fonctions peuvent être surchargées qu'elle soit pure ou non.
