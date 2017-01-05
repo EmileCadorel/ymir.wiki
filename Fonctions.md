@@ -65,7 +65,8 @@ Les fonctions peuvent être déclarées sous trois formes.
   }
  ```
  - Import
-Les fonctions pure importé qui ne contiennent pas de type de retour, seront considéré comme des fonctions externes void.
+
+Les fonctions pures importées qui ne contiennent pas de type de retour, seront considérées comme des fonctions externes void.
 
 
 ## Surcharge
