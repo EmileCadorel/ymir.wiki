@@ -47,6 +47,9 @@ Les fonctions peuvent être déclarées sous trois formes.
    putchar ('Y'); 
    ```
 
+ Les fonctions externes ne sont pas importé par défaut. Pour les importées il faut les déclarer comme public.
+
+
 ## Cas particuliers.
 
  - Récursivité.
@@ -66,7 +69,7 @@ Les fonctions peuvent être déclarées sous trois formes.
  ```
  - Import
 
-Les fonctions pures importées qui ne contiennent pas de type de retour, seront considérées comme des fonctions externes void.
+ Les fonctions pures importées qui ne contiennent pas de type de retour, seront considérées comme des fonctions externes void.
 
 
 ## Surcharge
