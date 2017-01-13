@@ -46,9 +46,18 @@ Les fonctions peuvent être déclarées sous trois formes.
    let b = foo (10);
    putchar ('Y'); 
    ```
+Elle peuvent également être déclaré comme variadic.
+
+    ```D
+    extern (C) printf (a : ptr!char, ...)
+    
+    // ...
+    printf (('salut %s, comment va tu ?').ptr, nom.ptr);
+    ```
+
 
  Les fonctions externes ne sont pas importées par défaut. Pour les importer il faut les déclarer comme publiques.
- 
+
  ```D
  public extern (C) putchar (c : char);
  ```
