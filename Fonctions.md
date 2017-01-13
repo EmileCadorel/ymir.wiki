@@ -46,7 +46,7 @@ Les fonctions peuvent être déclarées sous trois formes.
    let b = foo (10);
    putchar ('Y'); 
    ```
-Elle peuvent également être déclaré comme variadic.
+Elles peuvent également être déclarées comme variadic.
 
     ```D
     extern (C) printf (a : ptr!char, ...)
