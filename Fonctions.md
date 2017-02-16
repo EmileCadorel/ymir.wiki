@@ -34,6 +34,26 @@ Les fonctions peuvent être déclarées sous trois formes.
    ```
    Comme pour les fonctions pures, il n'est pas obligatoire de mettre le type de retour qui va être déduit.
  
+   Les fonctions impures peuvent être utilisées pour des appels au nombre de paramètres variable (variadics).
+   Un tuple est créé pour le dernier type, si il est non typé.
+
+```D
+   def test (a : int, b) {
+       println (b.typeid);
+   }
+
+   def test (a, b : int) {
+      println (a.typeid);
+   }
+
+   // ...
+   test (1, 'r', 'salut'); // Ok, '(char, string)'.
+   test (1); // Erreur, pas de surcharge de test applicable.
+   test ('salut', 2, 3); // Erreur, On n'utilise pas la deuxieme surcharge 'b' est typé.
+
+```
+
+
 - **Les fonctions externes :**
 
  Les fonctions externes sont des fonctions qui n'ont pas de code, leur code doit être fourni au moment de l'édition des liens.
