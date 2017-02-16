@@ -5,15 +5,16 @@ Les Structures permettent de créer de nouveaux types. Leurs instances sont allo
 Il existe deux syntaxe pour définir les structures:
 ```D
 struct (i : int) A;
-struct (f : float, tab : array!int) B;
+struct (f : float, tab : [int]) B;
 
 ```
 
 Ou :
 ```D
 struct 
-| i : int
--> A;
+| f : float
+| tab : [int]
+-> B;
 ```
 
 Et on les instancie:
