@@ -2,11 +2,18 @@
 
 Les Structures permettent de créer de nouveaux types. Leurs instances sont allouées dynamiquement et récupérées par le garbage collector.
 
-On les définis avec la syntaxe :
+Il existe deux syntaxe pour définir les structures:
 ```D
 struct (i : int) A;
 struct (f : float, tab : array!int) B;
 
+```
+
+Ou :
+```D
+struct 
+| i : int
+-> A;
 ```
 
 Et on les instancie:
