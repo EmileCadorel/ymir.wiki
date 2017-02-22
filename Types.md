@@ -62,6 +62,37 @@ let a = 10 .. -1;
 for (it in a) print (it);
 ```
 
+### Types à virgule fixe.
+
+Les types décimaux sont regroupés en deux catégories, signés et non signés.
+Un système de promotions est utilisé pour connaître les conversions implicites.
+Ymir intérdit la perte de précision implicite, on ne peut affecter (sans cast) que des types de taille inférieur vers supérieur.
+
+```D
+let a = 10; // a est de type int.
+let b = 1l; // b est de type long.
+
+a = b; // Erreur 
+b = a; // Ok
+
+```
+Il est aussi impossible de transformer un signé vers un non signé et inversement.
+
+```D
+let a = 1u; // a est de type uint
+let b = 1; // b est de type int
+
+a = b; // Erreur
+b = a; // Erreur
+
+a = cast:uint (b); // Ok
+
+```
+
+
+
+
+
 
 
 
